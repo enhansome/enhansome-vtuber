@@ -350,8 +350,8 @@
                 "id": 192019597,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-23T10:49:00Z",
-                "open_issues": 90,
+                "last_commit": "2026-11-25T14:21:47Z",
+                "open_issues": 97,
                 "owner": "dd-center",
                 "repo": "vdb",
                 "stars": 211,
@@ -581,7 +581,7 @@
                 "id": 297743810,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-25T00:16:21Z",
+                "last_commit": "2026-11-25T23:57:07Z",
                 "open_issues": 0,
                 "owner": "Speculative",
                 "repo": "hodllive",
@@ -892,10 +892,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2024-05-12T23:10:37Z",
-            "open_issues": 8,
+            "open_issues": 7,
             "owner": "sigvt",
             "repo": "masterchat",
-            "stars": 89,
+            "stars": 88,
             "topics": [
               "innertube",
               "livechat",
@@ -1245,7 +1245,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-25T03:09:51.894Z",
+    "last_updated": "2026-11-26T02:26:38.435Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤗 A curated list of Vtuber-related projects.",
