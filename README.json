@@ -350,8 +350,8 @@
                 "id": 192019597,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-25T14:21:47Z",
-                "open_issues": 97,
+                "last_commit": "2026-11-27T01:01:13Z",
+                "open_issues": 99,
                 "owner": "dd-center",
                 "repo": "vdb",
                 "stars": 211,
@@ -416,7 +416,7 @@
                 "open_issues": 55,
                 "owner": "HolodexNet",
                 "repo": "Holodex",
-                "stars": 673,
+                "stars": 675,
                 "topics": [
                   "hololive",
                   "vtuber",
@@ -581,7 +581,7 @@
                 "id": 297743810,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-25T23:57:07Z",
+                "last_commit": "2026-11-27T00:14:30Z",
                 "open_issues": 0,
                 "owner": "Speculative",
                 "repo": "hodllive",
@@ -892,10 +892,10 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2024-05-12T23:10:37Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "sigvt",
             "repo": "masterchat",
-            "stars": 88,
+            "stars": 89,
             "topics": [
               "innertube",
               "livechat",
@@ -1245,7 +1245,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-26T02:26:38.435Z",
+    "last_updated": "2026-11-27T02:23:42.964Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤗 A curated list of Vtuber-related projects.",
