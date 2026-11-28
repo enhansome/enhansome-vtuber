@@ -350,8 +350,8 @@
                 "id": 192019597,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-27T01:01:13Z",
-                "open_issues": 99,
+                "last_commit": "2026-11-28T01:14:33Z",
+                "open_issues": 107,
                 "owner": "dd-center",
                 "repo": "vdb",
                 "stars": 211,
@@ -581,7 +581,7 @@
                 "id": 297743810,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-27T00:14:30Z",
+                "last_commit": "2026-11-27T23:52:07Z",
                 "open_issues": 0,
                 "owner": "Speculative",
                 "repo": "hodllive",
@@ -752,7 +752,7 @@
                 "id": 314984533,
                 "language": "Svelte",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-21T18:17:54Z",
+                "last_commit": "2026-11-27T15:54:09Z",
                 "open_issues": 83,
                 "owner": "LiveTL",
                 "repo": "LiveTL",
@@ -1245,7 +1245,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T02:23:42.964Z",
+    "last_updated": "2026-11-28T02:09:26.513Z",
     "original_repository_info": {
       "archived": false,
       "description": "🤗 A curated list of Vtuber-related projects.",
